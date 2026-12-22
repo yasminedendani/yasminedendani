@@ -16,7 +16,7 @@ Mobile app that helps a shopper find a product and compare offers from several s
 
 - **Stack:** Flutter, Cubit + get_it, SQLite (offline cache), Flask on Vercel, Supabase PostgreSQL with Row Level Security, Firebase Cloud Messaging, EN / FR / AR with right-to-left support
 - **Status:** working MVP. Search currently uses a keyword scoring engine; a semantic-search layer is planned.
-- **My role:** [team lead / what you personally built: write 2 lines, only what is true]
+- **My role:** Team lead. Involved in all parts of the project: design, development, testing and documentation.
 - **Code:** private repository, walkthrough on request
 
 ### NurseSchedule: nurse roster generator (team project)
@@ -24,16 +24,21 @@ Builds nurse schedules with constraint satisfaction, simulated annealing and tab
 
 - **Stack:** Python, CSP, simulated annealing, tabu search
 - **Code:** [github.com/ilyyeees/ensia-intro-to-ai-project-nurse-roster](https://github.com/ilyyeees/ensia-intro-to-ai-project-nurse-roster)
-- **My part:** [what you did, in one line]
+- **My role:** Team member. Involved in all parts of the project: design, development, testing and documentation.
 
 ### Wahiba Help Academy: school management web app (team project)
 School management platform with role-based dashboards and secure login.
 
 - **Stack:** React, Vite, Tailwind CSS, Supabase (PostgreSQL, Auth)
 - **Code:** [github.com/chiraz-kaddour/School_Management_System](https://github.com/chiraz-kaddour/School_Management_System)
-- **My part:** [e.g. migration of the database schema to Supabase]
+- **My role:** Team member. Involved in all parts of the project: design, development, testing and documentation, including the migration of the database to Supabase.
 
-<!-- Makloop (food-surplus web platform): add it here once you send the repository link. -->
+### Makloop: eco-friendly marketplace web platform (team of 4)
+Web platform connecting customers, sellers and organizations in Algeria. It promotes affordable, eco-friendly consumption: users find baskets and products at reduced prices and reduce waste.
+
+- **Features:** customer profiles, order management, product reviews, subscription notifications, seller pack management
+- **Stack:** [add once confirmed]
+- **My role:** Team member. Involved in all parts of the project: design, development, testing and documentation.
 
 ## Beyond code
 
@@ -43,4 +48,3 @@ Secrétaire générale of the Skill&Tell scientific club at ENSIA (2026 to date)
 
 - Email: yasminedendani07@gmail.com
 - LinkedIn: [your link]
-- 
