@@ -47,4 +47,6 @@ Secrétaire générale of the Skill&Tell scientific club at ENSIA (2026 to date)
 ## Contact
 
 - Email: yasminedendani07@gmail.com
-- LinkedIn: [your link]
+- LinkedIn: https://www.linkedin.com/in/yasmine-dendani
+
+- 
